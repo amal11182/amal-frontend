@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amal Beauty — Pretty. Pink. Vegan.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="floaties">
+  <span style="left:5%; animation-delay:0s;">♡</span>
+  <span style="left:20%; animation-delay:3s;">✦</span>
+  <span style="left:35%; animation-delay:6s;">♡</span>
+  <span style="left:50%; animation-delay:1s;">✦</span>
+  <span style="left:65%; animation-delay:5s;">♡</span>
+  <span style="left:80%; animation-delay:2s;">✦</span>
+  <span style="left:92%; animation-delay:8s;">♡</span>
+</div>
+
+<header>
+  <nav>
+    <div class="logo script">amal <span class="dot">♡</span> beauty</div>
+    <div class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#about">Our Promise</a>
+      <a href="#join">Join Us</a>
+    </div>
+    <a href="#shop" class="nav-cta">Shop Now</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="badge">✨ 100% Vegan &amp; Cruelty-Free ✨</div>
+    <h1 class="display"><span class="amal script" style="font-size:0.55em; display:block;">welcome to</span>Amal Beauty</h1>
+    <p class="slogan">Pretty in <span class="accent">pink</span>. Kind to every bunny. <span class="accent">Vegan makeup</span> that loves you back.</p>
+    <div class="hero-actions">
+      <a href="#shop" class="btn-main">Shop the Collection</a>
+      <a href="#about" class="btn-outline">Our Vegan Promise</a>
+    </div>
+  </div>
+</section>
+
+<section class="showcase" id="shop">
+  <div class="wrap">
+    <div class="showcase-head">
+      <div class="eyebrow">Bestsellers</div>
+      <h2 class="display">Foundation. Mascara. <span>Lipstick.</span></h2>
+    </div>
+    <!-- Product cards are fetched from /api/products and rendered by script.js -->
+    <div class="product-row" id="product-row">
+      <p style="text-align:center; grid-column:1/-1;">Loading products…</p>
+    </div>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="wrap promise-row">
+    <div class="promise-item">
+      <div class="icon">🐰</div>
+      <div class="title">Cruelty-Free</div>
+      <div class="sub">Never tested on animals</div>
+    </div>
+    <div class="promise-item">
+      <div class="icon">🌸</div>
+      <div class="title">100% Vegan</div>
+      <div class="sub">Plant &amp; mineral pigments only</div>
+    </div>
+    <div class="promise-item">
+      <div class="icon">💖</div>
+      <div class="title">Skin-Loved</div>
+      <div class="sub">Formulated to feel as good as it looks</div>
+    </div>
+    <div class="promise-item">
+      <div class="icon">♻️</div>
+      <div class="title">Refillable</div>
+      <div class="sub">Pretty packaging, less waste</div>
+    </div>
+  </div>
+</section>
+
+<section class="banner" id="about">
+  <div class="wrap">
+    <div class="script">hope, in every shade.</div>
+    <p>Amal means hope — and every lipstick, mascara, and foundation we make is proof that pretty and principled can be the exact same shade of pink.</p>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="newsletter">
+      <h2 class="display">Join the Amal Circle 💌</h2>
+      <p>New shades, first access, and a little extra pink in your inbox.</p>
+      <form id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="your@email.com" required>
+        <button type="submit">Sign Me Up</button>
+      </form>
+      <p id="newsletter-message" style="margin-top:14px; color:#fff; font-size:13.5px; display:none;"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo script">amal beauty</div>
+        <p>Vegan makeup in every shade of pink. Cruelty-free, always.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="#shop">Foundation</a>
+          <a href="#shop">Mascara</a>
+          <a href="#shop">Lipstick</a>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <a href="#about">Our Promise</a>
+          <a href="#">Vegan Certifications</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="#join">Newsletter</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 AMAL BEAUTY — MADE WITHOUT ANIMALS, MADE WITH LOVE 💕</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
